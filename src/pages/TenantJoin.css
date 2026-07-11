@@ -1,0 +1,105 @@
+.tj-page {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--paper);
+}
+
+.tj-card {
+  width: 100%;
+  max-width: 360px;
+}
+
+.tj-loading {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tj-error-icon {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.tj-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 32px;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.tj-message {
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.tj-info {
+  background: var(--cream);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.tj-info-label {
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.tj-info-value {
+  font-size: 14px;
+  color: var(--ink);
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.tj-info-value:last-child {
+  margin-bottom: 0;
+}
+
+.tj-form {
+  margin-bottom: 24px;
+}
+
+.tj-error {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: rgba(181, 74, 44, 0.08);
+  border: 1px solid var(--terracotta-mid);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--terracotta-deep);
+}
+
+.tj-submit {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  margin-top: 24px;
+}
+
+.tj-submit:disabled {
+  opacity: 0.6;
+}
+
+.tj-btn {
+  width: 100%;
+}
+
+.tj-note {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  margin: 0;
+}

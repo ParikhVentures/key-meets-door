@@ -1,0 +1,21 @@
+.pd-loading {
+  padding-top: 20px;
+}
+
+.pd-address {
+  padding: 22px 24px 18px;
+}
+
+.pd-address h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 6px;
+}
+
+.pd-sub {
+  font-size: 13px;
+  color: var(--muted);
+}

@@ -1,0 +1,17 @@
+.filter-chips {
+  display: flex;
+  gap: 8px;
+  padding: 0 12px 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.filter-chips::-webkit-scrollbar {
+  height: 0;
+}
+
+@media (min-width: 480px) {
+  .filter-chips {
+    padding: 0 16px 14px;
+  }
+}

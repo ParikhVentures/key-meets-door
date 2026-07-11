@@ -1,0 +1,218 @@
+.property-photos {
+  position: relative;
+  margin: 0 16px 20px;
+  height: 200px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--cream) 0%, var(--cream-deep) 100%);
+}
+
+/* Placeholder state */
+.photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--cream) 0%, var(--cream-deep) 100%);
+  border: 2px dashed var(--line);
+  border-radius: var(--radius-xl);
+  transition: all 0.2s;
+}
+
+.photo-placeholder:hover {
+  border-color: var(--terracotta);
+  background: linear-gradient(135deg, var(--terracotta-soft) 0%, var(--cream) 100%);
+}
+
+.photo-placeholder-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+}
+
+.photo-placeholder-content svg {
+  opacity: 0.4;
+}
+
+.photo-placeholder-text {
+  text-align: center;
+}
+
+.photo-placeholder-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.photo-placeholder-hint {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+/* Gallery state */
+.photo-gallery {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.photo-gallery::-webkit-scrollbar {
+  height: 4px;
+}
+
+.photo-gallery::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.photo-gallery::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 2px;
+}
+
+.photo-thumbnail {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-card);
+}
+
+.photo-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-delete {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(31, 26, 20, 0.7);
+  backdrop-filter: blur(8px);
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  opacity: 1;
+  transition: all 0.2s;
+}
+
+.photo-delete:hover {
+  background: rgba(181, 74, 44, 0.9);
+}
+
+.photo-add-more {
+  width: 140px;
+  height: 140px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  border: 2px dashed var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--muted);
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.photo-add-more:hover {
+  background: rgba(181, 74, 44, 0.1);
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+}
+
+.photo-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(31, 26, 20, 0.6) 100%);
+  pointer-events: none;
+}
+
+.photo-text {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  color: white;
+  z-index: 10;
+}
+
+.photo-label {
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 2px;
+}
+
+.photo-text h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.photo-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--forest-deep);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 10;
+}
+
+.photo-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--forest);
+  box-shadow: 0 0 0 3px rgba(79, 107, 58, 0.2);
+}
+
+@media (min-width: 480px) {
+  .property-photos {
+    margin: 0 24px 24px;
+    height: 220px;
+  }
+
+  .photo-thumbnail {
+    width: 160px;
+    height: 160px;
+  }
+
+  .photo-add-more {
+    width: 160px;
+    height: 160px;
+  }
+}

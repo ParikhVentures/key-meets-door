@@ -1,0 +1,32 @@
+.ap-form {
+  padding: 20px 24px 40px;
+}
+
+.ap-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 32px;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+}
+
+.ap-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.ap-field { flex: 1; }
+.ap-field-sm { flex: 0 0 80px; }
+
+.ap-save {
+  width: 100%;
+  margin-top: 32px;
+  padding: 16px;
+  font-size: 16px;
+}
+
+.ap-save:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

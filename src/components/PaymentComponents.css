@@ -1,0 +1,107 @@
+/* === YearPicker === */
+.year-picker {
+  display: flex; gap: 8px; padding: 6px 20px 18px;
+  overflow-x: auto; scrollbar-width: none;
+}
+.year-picker::-webkit-scrollbar { display: none; }
+.year-pill {
+  flex-shrink: 0;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 500;
+  padding: 6px 14px; border-radius: var(--radius-full);
+  background: white; color: var(--ink-soft);
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.year-pill.active {
+  background: var(--ink); color: var(--paper); border-color: var(--ink);
+}
+.year-pill-badge {
+  margin-left: 6px; font-size: 9px; color: var(--muted);
+}
+.year-pill.active .year-pill-badge { color: rgba(251, 247, 238, 0.6); }
+
+/* === YearHeader === */
+.year-head {
+  padding: 18px 24px 10px;
+  display: flex; align-items: flex-end; justify-content: space-between;
+}
+.year-title {
+  font-family: var(--font-display); font-size: 52px; font-weight: 400;
+  line-height: 0.9; letter-spacing: -0.04em;
+}
+.year-title em {
+  font-style: italic; color: var(--terracotta);
+  font-size: 28px; vertical-align: top;
+  display: inline-block; margin-left: 6px; transform: translateY(8px);
+}
+.year-meta { text-align: right; }
+.year-meta-v {
+  font-family: var(--font-mono); font-size: 13px; font-weight: 500;
+}
+.year-meta-k {
+  font-size: 9px; text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--muted); margin-top: 2px;
+}
+
+/* === MonthRow === */
+.month-row {
+  display: grid; grid-template-columns: 50px 1fr auto;
+  gap: 12px; align-items: center;
+  padding: 12px 14px; border-bottom: 1px solid var(--line-soft);
+  position: relative;
+}
+.month-row:last-child { border-bottom: none; }
+.month-row.future { opacity: 0.45; }
+.month-row.current {
+  background: linear-gradient(90deg, var(--terracotta-soft) 0%, transparent 100%);
+}
+.month-row.current::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px; background: var(--terracotta);
+}
+
+/* Month chip */
+.month-chip {
+  width: 50px; height: 56px; border-radius: 10px;
+  background: var(--cream); border: 1px solid var(--line-soft);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: flex-start;
+  overflow: hidden;
+}
+.month-chip.future { background: transparent; border-style: dashed; }
+.month-chip-band {
+  width: 100%; background: rgba(181, 74, 44, 0.12);
+  color: var(--terracotta); font-size: 8px; font-weight: 600;
+  letter-spacing: 0.16em; text-align: center; padding: 3px 0;
+  text-transform: uppercase;
+}
+.month-chip.future .month-chip-band { background: var(--cream-deep); color: var(--muted); }
+.month-chip-num {
+  font-family: var(--font-display); font-size: 22px; font-weight: 500;
+  line-height: 1; color: var(--ink); margin-top: 4px;
+}
+.month-chip-yr {
+  font-family: var(--font-mono); font-size: 8px;
+  color: var(--muted); margin-top: 1px;
+}
+
+/* Month info */
+.month-info { min-width: 0; }
+.month-due {
+  font-family: var(--font-display); font-size: 14px;
+  font-weight: 500; line-height: 1.2; margin-bottom: 3px;
+}
+.month-meta { font-size: 10px; color: var(--muted); }
+.month-meta strong { color: var(--ink-soft); font-weight: 500; }
+.month-late-text { color: var(--amber); font-weight: 500; }
+
+/* Month right */
+.month-right {
+  display: flex; flex-direction: column;
+  align-items: flex-end; gap: 4px;
+}
+.month-amt {
+  font-family: var(--font-mono); font-size: 13px;
+  font-weight: 500; color: var(--ink);
+}
+.month-amt.dim { color: var(--muted); font-weight: 400; }

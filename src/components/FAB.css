@@ -1,0 +1,28 @@
+.fab {
+  position: fixed;
+  bottom: 90px;
+  right: 16px;
+  width: 56px;
+  height: 56px;
+  background: var(--terracotta);
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: var(--shadow-fab);
+  cursor: pointer;
+  z-index: 40;
+  transition: transform 0.15s;
+}
+
+.fab:active {
+  transform: scale(0.92);
+}
+
+@media (min-width: 769px) {
+  .fab {
+    right: calc(50% - var(--phone-width) / 2 + 24px);
+  }
+}

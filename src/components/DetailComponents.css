@@ -1,0 +1,140 @@
+/* === TenantStrip === */
+.tenant-strip {
+  margin: 0 16px 18px;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  border: 1px solid var(--line-soft);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.tenant-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, #C97D5A, #B54A2C);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-family: var(--font-display);
+  font-size: 18px; font-weight: 500; flex-shrink: 0;
+}
+
+.tenant-info { flex: 1; }
+.tenant-name {
+  font-family: var(--font-display); font-size: 16px;
+  font-weight: 500; margin-bottom: 2px;
+}
+.tenant-since {
+  font-size: 11px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.1em;
+}
+.tenant-since strong {
+  color: var(--ink-soft); font-weight: 500;
+  text-transform: none; letter-spacing: 0; font-size: 12px;
+}
+.tenant-actions { display: flex; gap: 6px; }
+.tenant-action-btn {
+  width: 32px; height: 32px; border-radius: 10px;
+  background: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--terracotta); text-decoration: none;
+}
+
+/* === RentCard === */
+.rent-card {
+  margin: 0 16px 22px;
+  background: var(--ink);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  color: var(--paper);
+  position: relative;
+  overflow: hidden;
+}
+
+.rent-card::before {
+  content: ''; position: absolute;
+  top: -40px; right: -40px;
+  width: 140px; height: 140px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(181, 74, 44, 0.4) 0%, transparent 70%);
+}
+
+.rent-label {
+  font-size: 10px; text-transform: uppercase;
+  letter-spacing: 0.2em; color: rgba(251, 247, 238, 0.6);
+  margin-bottom: 6px; position: relative;
+}
+
+.rent-amount {
+  font-family: var(--font-display); font-size: 36px;
+  font-weight: 400; letter-spacing: -0.02em;
+  line-height: 1; position: relative;
+}
+
+.rent-period {
+  font-family: var(--font-body); font-size: 14px;
+  color: rgba(251, 247, 238, 0.5); margin-left: 4px;
+}
+
+.rent-meta {
+  margin-top: 14px; padding-top: 12px;
+  border-top: 1px solid rgba(251, 247, 238, 0.12);
+  display: flex; justify-content: space-between;
+  font-size: 11px; color: rgba(251, 247, 238, 0.6);
+  position: relative;
+}
+
+.rent-meta strong { color: var(--paper); font-weight: 500; }
+
+/* === FinancialRow === */
+.financial-row {
+  display: flex; justify-content: space-between;
+  align-items: center; padding: 14px 18px;
+  border-bottom: 1px solid var(--line-soft); gap: 12px;
+}
+
+.financial-row:last-child { border-bottom: none; }
+
+.financial-row-icon {
+  width: 32px; height: 32px; border-radius: 10px;
+  background: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; color: var(--ink-soft);
+}
+
+.financial-row-text { flex: 1; min-width: 0; }
+
+.financial-row-label {
+  font-size: 11px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 2px;
+}
+
+.financial-row-value {
+  font-family: var(--font-display); font-size: 17px;
+  font-weight: 500; color: var(--ink); letter-spacing: -0.01em;
+}
+
+.financial-row-value.mono {
+  font-family: var(--font-mono);
+  font-weight: 400; font-size: 15px; letter-spacing: 0;
+}
+
+.financial-row-aside {
+  font-size: 11px; color: var(--muted); text-align: right;
+}
+
+/* === SectionHeader === */
+.section-h-row {
+  padding: 8px 24px 14px;
+  display: flex; justify-content: space-between; align-items: baseline;
+}
+
+.section-h-row h3 {
+  font-family: var(--font-display); font-weight: 400;
+  font-style: italic; font-size: 22px; letter-spacing: -0.01em;
+}
+
+.section-h-action {
+  font-family: var(--font-body);
+  font-size: 11px; color: var(--terracotta);
+  font-weight: 500; letter-spacing: 0.02em;
+  background: none; border: none; cursor: pointer;
+}

@@ -1,0 +1,146 @@
+/* === Document Card === */
+.doc-card {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid var(--line-soft);
+  overflow: hidden;
+}
+
+.doc-header {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px 18px 14px;
+}
+
+.doc-icon {
+  width: 40px; height: 40px; border-radius: 12px;
+  background: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+}
+
+.doc-icon.insurance { background: #E5DBC8; color: var(--forest-deep); }
+.doc-icon.warranty { background: #F0DCC8; color: var(--amber); }
+.doc-icon.lease { background: var(--terracotta-mid); color: var(--terracotta-deep); }
+
+.doc-meta { flex: 1; min-width: 0; }
+.doc-meta-label {
+  font-size: 10px; font-weight: 500; text-transform: uppercase;
+  letter-spacing: 0.14em; color: var(--muted); margin-bottom: 2px;
+}
+.doc-meta-name {
+  font-family: var(--font-display); font-size: 17px;
+  font-weight: 500; line-height: 1.1; letter-spacing: -0.01em;
+}
+
+.pill-sm {
+  font-size: 10px; font-weight: 500;
+  padding: 4px 9px; border-radius: var(--radius-full);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+
+/* === Doc Rows === */
+.doc-rows { border-top: 1px solid var(--line-soft); }
+
+.doc-row {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 11px 18px; border-bottom: 1px solid var(--line-soft); gap: 12px;
+}
+.doc-row:last-child { border-bottom: none; }
+.doc-row-k {
+  font-size: 11px; text-transform: uppercase;
+  letter-spacing: 0.12em; color: var(--muted); flex-shrink: 0;
+}
+.doc-row-v {
+  font-family: var(--font-mono); font-size: 13px;
+  color: var(--ink); text-align: right; font-weight: 400;
+}
+.doc-row-v.serif {
+  font-family: var(--font-display); font-size: 14px; font-weight: 500;
+}
+
+/* === Doc Action === */
+.doc-action {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 18px; border-top: 1px solid var(--line-soft);
+  background: rgba(241, 234, 217, 0.4);
+}
+.doc-action-file {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 12px; color: var(--ink-soft); font-weight: 500;
+}
+.doc-action-file svg { color: var(--terracotta); }
+.doc-action-view {
+  font-size: 12px; color: var(--terracotta); font-weight: 500;
+}
+
+/* === Renewal callout === */
+.doc-renewal {
+  margin: 0 18px 14px;
+  background: rgba(201, 125, 31, 0.08);
+  border: 1px dashed var(--amber);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex; align-items: center; gap: 10px;
+  font-size: 11px; color: var(--ink-soft); line-height: 1.4;
+}
+.doc-renewal svg { color: var(--amber); flex-shrink: 0; }
+.doc-renewal strong { color: var(--amber); font-weight: 600; }
+
+/* === Appliance Row === */
+.appliance-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 11px 18px; border-bottom: 1px solid var(--line-soft);
+}
+.appliance-row:last-of-type { border-bottom: none; }
+.appliance-icon {
+  width: 28px; height: 28px; border-radius: 8px;
+  background: var(--cream);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--ink-soft);
+}
+.appliance-info { flex: 1; min-width: 0; }
+.appliance-name {
+  font-family: var(--font-display); font-size: 14px;
+  font-weight: 500; line-height: 1.1; margin-bottom: 1px;
+}
+.appliance-brand { font-size: 10px; color: var(--muted); }
+.appliance-expiry { text-align: right; }
+.appliance-exp-label {
+  font-size: 9px; text-transform: uppercase;
+  letter-spacing: 0.1em; color: var(--muted); margin-bottom: 1px;
+}
+.appliance-exp-date {
+  font-family: var(--font-mono); font-size: 11px;
+  color: var(--ink); font-weight: 500;
+}
+.appliance-exp-date.soon { color: var(--amber); }
+
+/* === Lease Progress === */
+.lease-progress {
+  padding: 14px 18px 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.lp-head {
+  display: flex; justify-content: space-between;
+  margin-bottom: 8px; font-size: 11px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 0.1em;
+}
+.lp-bar {
+  height: 6px; background: var(--cream-deep);
+  border-radius: var(--radius-full); overflow: hidden;
+}
+.lp-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--terracotta) 0%, var(--terracotta-deep) 100%);
+  border-radius: var(--radius-full); position: relative;
+  transition: width 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.lp-fill::after {
+  content: ''; position: absolute; right: -3px; top: 50%;
+  transform: translateY(-50%); width: 10px; height: 10px;
+  background: white; border: 2px solid var(--terracotta); border-radius: 50%;
+}
+.lp-foot {
+  display: flex; justify-content: space-between; margin-top: 8px;
+  font-family: var(--font-mono); font-size: 10px;
+  color: var(--ink-soft); font-weight: 500;
+}
